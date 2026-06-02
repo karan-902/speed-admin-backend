@@ -1,0 +1,12 @@
+export const REGISTER_ENDPOINT = "/register";
+export const CATEGORY_ENDPOINT = "/categories";
+export const PRODUCT_ENDPOINT = "/products";
+export const INVALID_CREDENTIALS = "Invalid credentials";
+export const LOGIN_RESPONSE_MESSAGE = "Login successful";
+export const REGISTER_RESPONSE_MESSAGE = "Register successful";
+export const LOGGEDOUT_RESPONSE_MESSAGE = "Logout successful";
+export const REFRESH_TOKEN_NOT_FOUND = "Session Expired";
+export const REFRESH_TOKEN = "refresh_token";
+export const ACCESS_TOKEN = "access_token";
+export const PRODUCT_STATUS = ["available", "archive"];
+export const CATEGORY_STATUS = ["available", "archive"];
